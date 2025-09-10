@@ -1,0 +1,29 @@
+{
+	"name": "Event Main",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 190472213313510
+				}
+			],
+			"actions": [
+				{
+					"type": "script",
+					"language": "javascript",
+					"script": [
+						"Init()",
+						"ResetMap()",
+						"StartGame()",
+						""
+					]
+				}
+			],
+			"sid": 904861674371167
+		}
+	],
+	"sid": 617298063615593
+}
